@@ -1,5 +1,4 @@
 # mboa-hub-cyber-sensitization
-
 # Community Cybersecurity Sensitization: Password Hygiene & Scam Awareness
 
 **Partner Organization:** MBOA HUB  
@@ -8,9 +7,22 @@
 
 ---
 
-## 1. Experience Overview
+## 1. Project Team & Contributors
 
-Over the past week, I partnered with **MBOA HUB** on a community outreach program focused on protecting children and their families from everyday digital threats. Sessions centered on:
+This community outreach initiative was designed, prepared, and delivered through collaborative teamwork combining technical cybersecurity insights, visual storytelling, and interactive presentations:
+
+* **Anchimbom Denzel** — *Program Leader, Presenter, & Curriculum Coordinator*  
+  Led overall program planning, session facilitation, curriculum structuring, and community outreach coordination with MBOA HUB.
+* **Bantar Gipson** — *Graphic Designer & PowerPoint Creator*  
+  Designed child-friendly and parent-accessible visual aids, posters, and PowerPoint slide decks to translate technical security concepts into clear, engaging visuals.
+* **Ndamnsa Clement** — *Ethical Hacker, Presenter, & Forensic Analyst*  
+  Co-presented technical sessions and demonstrated real-world password vulnerabilities, attack perspectives, and digital footprint/forensic awareness.
+
+---
+
+## 2. Experience Overview
+
+Over the past week, our team partnered with **MBOA HUB** on a community outreach program focused on protecting children and their families from everyday digital threats. Using custom PowerPoint presentations, visual graphics, and live demonstrations, our sessions centered on:
 
 * **Sensitizing children** on the dangers and vulnerabilities of weak, guessable passwords and casual password sharing.
 * **Teaching practical password creation** using simple, memorable steps kids can apply consistently.
@@ -18,7 +30,7 @@ Over the past week, I partnered with **MBOA HUB** on a community outreach progra
 
 ---
 
-## 2. Core Risks & Vulnerabilities Addressed
+## 3. Core Risks & Vulnerabilities Addressed
 
 To make abstract security concepts relatable to both younger learners and adults, sessions broke down real-world failure points:
 
@@ -29,7 +41,7 @@ To make abstract security concepts relatable to both younger learners and adults
 
 ---
 
-## 3. Password Creation Steps & Techniques Taught
+## 4. Password Creation Steps & Techniques Taught
 
 Sessions used a clear, repeatable workflow so children and parents could build strong passwords without relying on hard-to-remember gibberish:
 
@@ -41,15 +53,16 @@ Sessions used a clear, repeatable workflow so children and parents could build s
 5. **Verify & Protect Access:** Double-check spelling, avoid writing plain-text passwords in obvious shared spots, and pair important accounts with extra verification (such as two-factor authentication / login alerts) where available.
 
 ### Teaching Techniques Used with Kids & Parents
+* **Custom Visual Slides & Graphics:** Illustrated slides and graphic handouts showing how attackers guess predictable passwords versus how strong passphrases protect accounts.
 * **Visual & Story Analogies:** Comparing weak passwords to a front door left unlocked or a key taped under the mat, and comparing password sharing to handing out spare keys without tracking them.
 * **"Guess My Password" Live Demos:** Showing why common patterns and personal details fail immediately, while longer passphrases hold up much better.
 * **Parent–Child Pair Exercises:** Having children and parents practice building strong passphrases together and agreeing on ground rules for shared devices and account privacy.
 
 ---
 
-## 4. Next Plan: Local Scam-Alert Recognition Competitions
+## 5. Next Plan: Local Scam-Alert Recognition Competitions
 
-Building on this foundation, the next phase is organizing **community competitions for children and parents** in the local area to test and sharpen their ability to spot scam alerts and deceptive messages before acting on them.
+Building on this foundation, our next phase is organizing **community competitions for children and parents** in our local area to test and sharpen their ability to spot scam alerts and deceptive messages before acting on them.
 
 ### Planned Competition Structure
 * **Age-Appropriate & Family Tracks:**
@@ -61,6 +74,6 @@ Building on this foundation, the next phase is organizing **community competitio
   * **Verification Habit:** Naming a safe way to check legitimacy (e.g., contacting the person/organization through a known, separate channel rather than replying directly).
   * **Response & Calmness:** Avoiding impulsive clicks or panic replies.
 * **Rollout Roadmap:**
-  1. **Scenario Design:** Create realistic local-context scam examples (SMS/chat lures, fake alerts, prize/account hooks) with clear answer keys and teaching notes.
+  1. **Scenario & Visual Design:** Create realistic local-context scam examples (SMS/chat lures, fake alerts, prize/account hooks) with visual cards, answer keys, and teaching notes.
   2. **Venue & Format Planning:** Secure a community space, structure timed rounds + rapid debriefs after each round so everyone learns why a lure works.
   3. **Community Outreach & Prizes:** Invite local families through MBOA HUB and neighborhood networks, with practical recognition and small educational/tech-friendly rewards.
